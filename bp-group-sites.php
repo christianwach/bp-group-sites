@@ -6,7 +6,7 @@
  * Description:       Creates many-to-many relationships between BuddyPress Groups and WordPress Sites.
  * Plugin URI:        https://github.com/christianwach/bp-group-sites
  * GitHub Plugin URI: https://github.com/christianwach/bp-group-sites
- * Version:           0.4.1a
+ * Version:           0.4.1
  * Author:            Christian Wach
  * Author URI:        https://haystack.co.uk
  * License:           GPLv2 or later
@@ -36,7 +36,7 @@
 defined( 'ABSPATH' ) || exit;
 
 // Set our version here.
-define( 'BPGSITES_VERSION', '0.4.1a' );
+define( 'BPGSITES_VERSION', '0.4.1' );
 
 // Store reference to this file.
 if ( ! defined( 'BPGSITES_FILE' ) ) {
