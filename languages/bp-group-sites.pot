@@ -2,42 +2,42 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: BP Group Sites 0.4.0a\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bp-group-sites\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-02-05T20:55:09+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-11T18:41:20+00:00\n"
+"Project-Id-Version: BP Group Sites 0.4.1a\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bp-group-sites\n"
 "X-Domain: bp-group-sites\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: bp-group-sites.php
-#: includes/bpgsites-admin.php:155
-#: includes/bpgsites-admin.php:156
+#: bp-group-sites.php:5
+#: includes/bpgsites-admin.php:152
+#: includes/bpgsites-admin.php:153
 msgid "BP Group Sites"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: bp-group-sites.php
+#: bp-group-sites.php:7
 msgid "https://github.com/christianwach/bp-group-sites"
 msgstr ""
 
 #. Description of the plugin
-#: bp-group-sites.php
+#: bp-group-sites.php:6
 msgid "Creates many-to-many relationships between BuddyPress Groups and WordPress Sites."
 msgstr ""
 
 #. Author of the plugin
-#: bp-group-sites.php
+#: bp-group-sites.php:10
 msgid "Christian Wach"
 msgstr ""
 
 #. Author URI of the plugin
-#: bp-group-sites.php
+#: bp-group-sites.php:11
 msgid "https://haystack.co.uk"
 msgstr ""
 
@@ -87,8 +87,8 @@ msgstr ""
 
 #: assets/templates/bpgsites/bpgsites-loop.php:135
 #: assets/templates/twentysixteen/bpgsites-loop.php:135
-#: includes/bpgsites-groups.php:609
-#: includes/bpgsites-groups.php:719
+#: includes/bpgsites-groups.php:608
+#: includes/bpgsites-groups.php:718
 msgid "Sorry, there were no sites found."
 msgstr ""
 
@@ -127,191 +127,191 @@ msgid "Alphabetical"
 msgstr ""
 
 #. translators: %s: The plural name for Group Sites.
-#: includes/bp-bpgsites-component.php:88
+#: includes/bp-bpgsites-component.php:94
 #, php-format
 msgid "Search %s..."
 msgstr ""
 
 #. translators: %s The link to the Group.
-#: includes/bpgsites-activity.php:195
+#: includes/bpgsites-activity.php:194
 #, php-format
 msgid "Posted in: %s"
 msgstr ""
 
-#: includes/bpgsites-activity.php:224
+#: includes/bpgsites-activity.php:223
 msgid "BuddyPress Comment Group"
 msgstr ""
 
-#: includes/bpgsites-activity.php:260
+#: includes/bpgsites-activity.php:259
 msgid "This comment is a reply. It appears in the same group as the comment it is in reply to. If there is a deeper thread of replies, then the original comment determines the group in which it appears."
 msgstr ""
 
 #. translators: %s The name of the Group.
-#: includes/bpgsites-activity.php:268
+#: includes/bpgsites-activity.php:267
 #, php-format
 msgid "This comment appears in the group %s."
 msgstr ""
 
-#: includes/bpgsites-activity.php:329
-#: includes/bpgsites-activity.php:363
+#: includes/bpgsites-activity.php:328
+#: includes/bpgsites-activity.php:362
 msgid "You are not allowed to edit comments on this post."
 msgstr ""
 
-#: includes/bpgsites-activity.php:480
+#: includes/bpgsites-activity.php:479
 msgid "Anonymous"
 msgstr ""
 
-#: includes/bpgsites-activity.php:487
+#: includes/bpgsites-activity.php:486
 msgid "post"
 msgstr ""
 
 #. translators: 1: The User link, 2: The link to the comment, 3: The activity name, 4: The link to the post, 5: The link to the group.
-#: includes/bpgsites-activity.php:499
+#: includes/bpgsites-activity.php:498
 #, php-format
 msgid "%1$s left a %2$s on a %3$s %4$s in the group %5$s:"
 msgstr ""
 
-#: includes/bpgsites-activity.php:501
+#: includes/bpgsites-activity.php:500
 msgid "comment"
 msgstr ""
 
 #. translators: %s: The plural name for Group Sites.
-#: includes/bpgsites-activity.php:606
+#: includes/bpgsites-activity.php:605
 #, php-format
 msgid "Comments in %s"
 msgstr ""
 
-#: includes/bpgsites-activity.php:830
+#: includes/bpgsites-activity.php:829
 msgid "Create an account to reply"
 msgstr ""
 
-#: includes/bpgsites-activity.php:833
+#: includes/bpgsites-activity.php:832
 msgid "Login to reply"
 msgstr ""
 
-#: includes/bpgsites-activity.php:894
+#: includes/bpgsites-activity.php:893
 msgid "Join group to reply"
 msgstr ""
 
-#: includes/bpgsites-activity.php:990
-#: includes/bpgsites-activity.php:1041
+#: includes/bpgsites-activity.php:989
+#: includes/bpgsites-activity.php:1040
 msgid "Create an account to leave a comment"
 msgstr ""
 
-#: includes/bpgsites-activity.php:993
-#: includes/bpgsites-activity.php:1043
+#: includes/bpgsites-activity.php:992
+#: includes/bpgsites-activity.php:1042
 msgid "Login to leave a comment"
 msgstr ""
 
 #. translators: 1: The URL, 2: The anchor text.
-#: includes/bpgsites-activity.php:1001
-#: includes/bpgsites-activity.php:1017
+#: includes/bpgsites-activity.php:1000
+#: includes/bpgsites-activity.php:1016
 #, php-format
 msgid "<a href=\"%1$s\">%2$s</a>"
 msgstr ""
 
-#: includes/bpgsites-activity.php:1010
+#: includes/bpgsites-activity.php:1009
 msgid "Join a group to leave a comment"
 msgstr ""
 
 #. translators: %s: The paragraph text.
-#: includes/bpgsites-activity.php:1054
+#: includes/bpgsites-activity.php:1053
 #, php-format
 msgid "Join a group to leave a comment on %s"
 msgstr ""
 
 #. translators: %s: The singular name of a Group Site.
-#: includes/bpgsites-activity.php:1290
+#: includes/bpgsites-activity.php:1289
 #, php-format
 msgid "Groups reading this %s"
 msgstr ""
 
-#: includes/bpgsites-activity.php:1349
-#: includes/bpgsites-activity.php:1701
-#: includes/bpgsites-activity.php:1926
+#: includes/bpgsites-activity.php:1348
+#: includes/bpgsites-activity.php:1700
+#: includes/bpgsites-activity.php:1925
 msgid "My Groups"
 msgstr ""
 
-#: includes/bpgsites-activity.php:1384
-#: includes/bpgsites-activity.php:1714
-#: includes/bpgsites-activity.php:1957
+#: includes/bpgsites-activity.php:1383
+#: includes/bpgsites-activity.php:1713
+#: includes/bpgsites-activity.php:1956
 msgid "Linked Groups"
 msgstr ""
 
-#: includes/bpgsites-activity.php:1419
-#: includes/bpgsites-activity.php:1727
+#: includes/bpgsites-activity.php:1418
+#: includes/bpgsites-activity.php:1726
 msgid "Public Groups"
 msgstr ""
 
-#: includes/bpgsites-activity.php:1451
+#: includes/bpgsites-activity.php:1450
 msgid "Group Home Page"
 msgstr ""
 
-#: includes/bpgsites-activity.php:1548
+#: includes/bpgsites-activity.php:1547
 msgid "Filter comments by group"
 msgstr ""
 
-#: includes/bpgsites-activity.php:1678
+#: includes/bpgsites-activity.php:1677
 msgid "Show all groups"
 msgstr ""
 
-#: includes/bpgsites-activity.php:1688
+#: includes/bpgsites-activity.php:1687
 msgid "Showcase Groups"
 msgstr ""
 
-#: includes/bpgsites-activity.php:1736
+#: includes/bpgsites-activity.php:1735
 msgid "Filter"
 msgstr ""
 
-#: includes/bpgsites-activity.php:1913
+#: includes/bpgsites-activity.php:1912
 msgid "Post in"
 msgstr ""
 
 #. translators: %s: The plural name of the User's Group Sites.
-#: includes/bpgsites-activity.php:2350
+#: includes/bpgsites-activity.php:2349
 #, php-format
 msgid "All Recent Activity in your %s"
 msgstr ""
 
 #. translators: %s: The plural name of the public Group Sites.
-#: includes/bpgsites-activity.php:2368
+#: includes/bpgsites-activity.php:2367
 #, php-format
 msgid "Recent Activity in Public %s"
 msgstr ""
 
 #. translators: %s: The plural name of Group Sites.
-#: includes/bpgsites-activity.php:2420
+#: includes/bpgsites-activity.php:2419
 #, php-format
 msgid "Friends Activity in your %s"
 msgstr ""
 
 #. translators: %s: The singular name of a Group Site.
-#: includes/bpgsites-activity.php:2514
+#: includes/bpgsites-activity.php:2513
 #, php-format
 msgid "Recent Comments in this %s"
 msgstr ""
 
-#: includes/bpgsites-activity.php:2722
+#: includes/bpgsites-activity.php:2721
 msgid "Group Site Posts"
 msgstr ""
 
-#: includes/bpgsites-admin.php:197
+#: includes/bpgsites-admin.php:194
 msgid "You do not have permission to access this page."
 msgstr ""
 
-#: includes/bpgsites-admin.php:462
-#: includes/bpgsites-admin.php:468
-#: includes/bpgsites-admin.php:506
-#: includes/bpgsites-admin.php:592
+#: includes/bpgsites-admin.php:459
+#: includes/bpgsites-admin.php:465
+#: includes/bpgsites-admin.php:503
+#: includes/bpgsites-admin.php:589
 msgid "Group Sites"
 msgstr ""
 
-#: includes/bpgsites-admin.php:465
-#: includes/bpgsites-admin.php:549
+#: includes/bpgsites-admin.php:462
+#: includes/bpgsites-admin.php:546
 msgid "Group Site"
 msgstr ""
 
-#: includes/bpgsites-admin.php:471
+#: includes/bpgsites-admin.php:468
 msgid "Visit Group Site"
 msgstr ""
 
@@ -338,108 +338,108 @@ msgid "Add"
 msgstr ""
 
 #. translators: %s: The singular name for Group Sites.
-#: includes/bpgsites-groups.php:176
+#: includes/bpgsites-groups.php:175
 #, php-format
 msgid "%s successfully added to Group"
 msgstr ""
 
 #. translators: %s: The singular name for Group Sites.
-#: includes/bpgsites-groups.php:192
+#: includes/bpgsites-groups.php:191
 #, php-format
 msgid "%s successfully removed from Group"
 msgstr ""
 
-#: includes/bpgsites-groups.php:215
+#: includes/bpgsites-groups.php:214
 msgid "Group successfully invited"
 msgstr ""
 
-#: includes/bpgsites-groups.php:220
+#: includes/bpgsites-groups.php:219
 msgid "Something went wrong - group invitation not sent."
 msgstr ""
 
-#: includes/bpgsites-groups.php:231
+#: includes/bpgsites-groups.php:230
 msgid "The invitation has been accepted."
 msgstr ""
 
-#: includes/bpgsites-groups.php:241
+#: includes/bpgsites-groups.php:240
 msgid "The invitation has been declined."
 msgstr ""
 
 #. translators: 1: The name of the site, 2: The name of the Group.
-#: includes/bpgsites-groups.php:260
+#: includes/bpgsites-groups.php:259
 #, php-format
 msgid "Your group is no longer reading \"%1$s\" with %2$s"
 msgstr ""
 
 #. translators: 1: The name of the invited group.
-#: includes/bpgsites-groups.php:474
+#: includes/bpgsites-groups.php:473
 #, php-format
 msgid "You are receiving this message because you are an administrator of the group \"%1$s\""
 msgstr ""
 
 #. translators: 2: The singular name for Group Sites, 3: The name of the site, 4: The name of the inviting group, 5: The plural name for Group Sites.
-#: includes/bpgsites-groups.php:476
+#: includes/bpgsites-groups.php:475
 #, php-format
 msgid "Your group has been invited to read the %2$s \"%3$s\" with the group \"%4$s\". To accept or decline the invitation, click the link below to visit the %5$s admin page for your group."
 msgstr ""
 
 #. translators: 1: The blog name, 2: The name of the inviting group.
-#: includes/bpgsites-groups.php:494
+#: includes/bpgsites-groups.php:493
 #, php-format
 msgid "An invitation to read \"%1$s\" with the group \"%2$s\""
 msgstr ""
 
-#: includes/bpgsites-groups.php:737
+#: includes/bpgsites-groups.php:736
 msgid "BP Group Sites Admin Screen"
 msgstr ""
 
-#: includes/bpgsites-groups.php:793
+#: includes/bpgsites-groups.php:792
 msgid "Invitations to read with other groups"
 msgstr ""
 
 #. translators: 1: The name of the blog, 2: The name of the inviting group.
-#: includes/bpgsites-groups.php:819
+#: includes/bpgsites-groups.php:818
 #, php-format
 msgid "Read \"%1$s\" with \"%2$s\""
 msgstr ""
 
-#: includes/bpgsites-groups.php:826
+#: includes/bpgsites-groups.php:825
 msgid "Accept"
 msgstr ""
 
-#: includes/bpgsites-groups.php:827
+#: includes/bpgsites-groups.php:826
 msgid "Decline"
 msgstr ""
 
-#: includes/bpgsites-groups.php:1202
+#: includes/bpgsites-groups.php:1201
 msgid "Read with other groups"
 msgstr ""
 
-#: includes/bpgsites-groups.php:1248
+#: includes/bpgsites-groups.php:1247
 msgid "Reading with"
 msgstr ""
 
-#: includes/bpgsites-groups.php:1261
+#: includes/bpgsites-groups.php:1260
 msgid "Stop"
 msgstr ""
 
-#: includes/bpgsites-groups.php:1277
+#: includes/bpgsites-groups.php:1276
 msgid "Invite to read"
 msgstr ""
 
-#: includes/bpgsites-groups.php:1280
+#: includes/bpgsites-groups.php:1279
 msgid "Find a group to invite"
 msgstr ""
 
-#: includes/bpgsites-groups.php:1283
+#: includes/bpgsites-groups.php:1282
 msgid "Send invitation"
 msgstr ""
 
-#: includes/bpgsites-groups.php:1617
+#: includes/bpgsites-groups.php:1616
 msgid "To make this group a showcase group, make sure that it is set to \"Private\" above, then check the box below. The effect will be that the comments left by members of this group will always appear to readers. Only other members of this group will be able to reply to those comments."
 msgstr ""
 
-#: includes/bpgsites-groups.php:1620
+#: includes/bpgsites-groups.php:1619
 msgid "Make this group a showcase group"
 msgstr ""
 
