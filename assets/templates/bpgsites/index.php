@@ -26,7 +26,7 @@ get_header( 'buddypress' );
 			<h3>
 				<?php
 
-				echo sprintf(
+				printf(
 					/* translators: %s: The plural name for Group Sites. */
 					esc_html__( '%s Directory', 'bp-group-sites' ),
 					esc_html( bpgsites_get_extension_plural() )
