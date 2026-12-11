@@ -24,7 +24,6 @@ class BP_Group_Sites_Activity {
 	 * Groups array.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var array
 	 */
 	public $groups = [];

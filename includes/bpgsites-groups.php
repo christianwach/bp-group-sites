@@ -31,7 +31,6 @@ class BPGSites_Group_Extension extends BP_Group_Extension {
 	 * Disable the creation step.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var bool
 	 */
 	public $enable_create_step = false;

@@ -24,7 +24,6 @@ class BP_Group_Sites_Admin {
 	 * Plugin options array.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var array
 	 */
 	public $bpgsites_options = [];
@@ -33,7 +32,6 @@ class BP_Group_Sites_Admin {
 	 * Settings Page reference.
 	 *
 	 * @since 0.3.3
-	 * @access public
 	 * @var string
 	 */
 	public $settings_page;
@@ -42,7 +40,6 @@ class BP_Group_Sites_Admin {
 	 * Settings Page slug.
 	 *
 	 * @since 0.3.3
-	 * @access public
 	 * @var string
 	 */
 	public $settings_page_slug = 'bpgsites_settings';

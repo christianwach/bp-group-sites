@@ -86,7 +86,6 @@ class BP_Group_Sites {
 	 * Admin object.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var BP_Group_Sites_Admin
 	 */
 	public $admin;
@@ -95,7 +94,6 @@ class BP_Group_Sites {
 	 * Activity object.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var BP_Group_Sites_Activity
 	 */
 	public $activity;
